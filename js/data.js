@@ -87,7 +87,7 @@ const projects = [
         title: "Scrapyard Scavengers",
         category: "Game Design",
         description: "A board game design project focused on gameplay, user experience and user testing.",
-        image: "images/scrapyardscavengers.png",
+        image: "images/scrapyardscavengers.jpg",
         skills: ["Board Game", "User Testing", "UX"],
         date: "2026-11"
     },

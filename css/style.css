@@ -557,6 +557,191 @@ main {
   outline-offset: 4px;
 }
 
+
+/* Dynamic Project Cards */
+
+.card-image {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.card-buttons {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+#result-count {
+  font-weight: 500;
+}
+
+#no-results {
+  padding: 24px;
+  border: 1px solid var(--color-text);
+  border-radius: var(--border-radius);
+  text-align: center;
+}
+
+
+/* Dynamic Case Study */
+
+.project-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.project-section[hidden] {
+  display: none;
+}
+
+#project-challenges {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.highlight-card {
+  min-width: 0;
+}
+
+.highlight-card h3 {
+  overflow-wrap: anywhere;
+}
+
+
+/* Rating Stepper */
+
+.rating-section {
+  margin-top: var(--gap);
+}
+
+.rating-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.rating-controls button {
+  min-width: 44px;
+  font-size: var(--fs-lead);
+  font-weight: 600;
+}
+
+#rating-value {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+}
+
+.rating-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  background: transparent;
+  box-shadow: none;
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+
+/* Dark Mode */
+
+[data-bs-theme="dark"] {
+  --color-one: #121212;
+  --color-text: #ffffff;
+}
+
+[data-bs-theme="dark"] body {
+  background-color: var(--color-one);
+  color: var(--color-text);
+}
+
+[data-bs-theme="dark"] .navigation,
+[data-bs-theme="dark"] .primary-spotlight,
+[data-bs-theme="dark"] .sidebar,
+[data-bs-theme="dark"] .card,
+[data-bs-theme="dark"] .site-footer,
+[data-bs-theme="dark"] .detail-hero,
+[data-bs-theme="dark"] .main-content,
+[data-bs-theme="dark"] .contact-hero,
+[data-bs-theme="dark"] .contact-content {
+  background: rgba(35, 35, 35, 0.7);
+  border-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+[data-bs-theme="dark"] .drawer {
+  background: var(--color-one);
+  color: var(--color-text);
+}
+
+[data-bs-theme="dark"] .form-control,
+[data-bs-theme="dark"] #search {
+  background: var(--color-one);
+  color: var(--color-text);
+  border-color: var(--color-text);
+}
+
+[data-bs-theme="dark"] .form-control::placeholder {
+  color: #b5b5b5;
+}
+
+[data-bs-theme="dark"] .form-control:focus,
+[data-bs-theme="dark"] #search:focus {
+  border-color: var(--color-five);
+  box-shadow: 0 0 5px var(--color-five), 0 0 20px var(--color-five);
+}
+
+[data-bs-theme="dark"] .btn-outline.theme-primary {
+  color: var(--color-text);
+  border-color: var(--color-text);
+}
+
+[data-bs-theme="dark"] .btn-solid.theme-primary {
+  color: var(--color-four);
+  background: var(--color-five);
+}
+
+[data-bs-theme="dark"] .btn-outline.theme-primary:hover,
+[data-bs-theme="dark"] .btn-outline.theme-primary:focus-visible {
+  color: var(--color-four);
+  background: var(--color-five);
+  border-color: var(--color-five);
+}
+
+[data-bs-theme="dark"] .card li,
+[data-bs-theme="dark"] .highlight-card,
+[data-bs-theme="dark"] .accordion-item {
+  border-color: var(--color-text);
+}
+
+[data-bs-theme="dark"] .card li:hover {
+  color: var(--color-four);
+  border-color: var(--color-five);
+}
+
+
+[data-bs-theme="dark"] #contact-form .invalid-feedback {
+  color: #ff9999;
+}
+
+[data-bs-theme="dark"] #contact-form .form-control.inval,
+[data-bs-theme="dark"] #contact-form .check.inval {
+  border-color: #ff9999;
+}
+
+[data-bs-theme="dark"] #contact-form .form-control.inval:focus {
+  border-color: #ff9999;
+  box-shadow: 0 0 5px #ff9999;
+}
+
+[data-bs-theme="dark"] .rating-controls button:disabled {
+  background: transparent;
+  box-shadow: none;
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+
 @media (min-width: 768px) {
   .detail-sidebar {
     position: sticky;

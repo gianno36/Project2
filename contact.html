@@ -11,6 +11,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
         <script type="module" src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/data.js" defer></script>
         <script src="js/main.js" defer></script>
     </head>
     <body>
@@ -39,8 +40,8 @@
                             </div>
 
                             <div class="d-flex align-items-center gap-2">
-                                <button class="btn-outline theme-primary" type="button">Dark mode</button>
-                                <span class="badge saved-counter">Saved: 0</span>
+                                <button class="btn-outline theme-primary" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+                                <span class="badge saved-counter" id="saved-counter" aria-live="polite">Saved: 0</span>
                             </div>
                         </div>
                     </dialog>

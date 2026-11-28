@@ -12,6 +12,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
         <script type="module" src="js/bootstrap.bundle.min.js"></script>
         <script src="js/data.js" defer></script>
+        <script src="js/main.js" defer></script>
     </head>
     <body>
         <header>
@@ -39,8 +40,8 @@
                             </div>
 
                             <div class="d-flex align-items-center gap-2">
-                                <button class="btn-outline theme-primary" type="button">Dark mode</button>
-                                <span class="badge saved-counter">Saved: 0</span>
+                                <button class="btn-outline theme-primary" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+                                <span class="badge saved-counter" id="saved-counter" aria-live="polite">Saved: 0</span>
                             </div>
                         </div>
                     </dialog>
@@ -70,25 +71,27 @@
                 </aside>
             </section>
 
-            <section class="mt-4" id="projects">
-                <h2 class="secondary-title">My Projects</h2>
+            
+<section id="projects" class="mt-4">
+    <h2 class="secondary-title">My Projects</h2>
 
-                <label for="search">Search projects</label>
-                <input class="form-control mb-3" type="search" id="search" placeholder="Search projects...">
+    <label for="search">Search Projects</label>
+    <input class="form-control mb-3" type="search" id="search" placeholder="Search projects...">
 
-                <div class="d-flex flex-wrap gap-2 mb-3">
-                    <button class="btn-solid theme-primary" type="button">All</button>
-                    <button class="btn-outline theme-primary" type="button">UI/UX</button>
-                    <button class="btn-outline theme-primary" type="button">Web Development</button>
-                    <button class="btn-outline theme-primary" type="button">Game Design</button>
-                    <button class="btn-outline theme-primary" type="button">Product Design</button>
-                </div>
+    <div class="d-flex flex-wrap gap-2 mb-3" id="filters">
+        <button class="btn-solid theme-primary" type="button" data-category="All" aria-pressed="true">All</button>
+        <button class="btn-outline theme-primary" type="button" data-category="UI/UX" aria-pressed="false">UI/UX</button>
+        <button class="btn-outline theme-primary" type="button" data-category="Web Development" aria-pressed="false">Web Development</button>
+        <button class="btn-outline theme-primary" type="button" data-category="Game Design" aria-pressed="false">Game Design</button>
+        <button class="btn-outline theme-primary" type="button" data-category="Product Design" aria-pressed="false">Product Design</button>
+    </div>
 
-                <p>Projects coming soon.</p>
+    <p id="result-count" aria-live="polite">Showing 8 projects</p>
+    <p id="no-results" hidden>No projects found. Try another search or category.</p>
+    <div class="row g-4 cards-gallery" id="project-cards">
+    </div>
+</section>
 
-                <div class="row g-4 cards-gallery">
-                </div>
-            </section>
 
             <section class="skills-gallery mt-4">
                 <h2 class="secondary-title">My Skills</h2>
