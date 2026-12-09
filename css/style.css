@@ -358,6 +358,12 @@ main {
   border-radius: var(--border-radius);
 }
 
+.project-category {
+    font-size: var(--fs-body);
+    font-weight: 600;
+    margin: 0;
+}
+
 .detail-list {
   display: flex;
   flex-direction: column;
@@ -503,12 +509,12 @@ main {
 
 /* Form Validation */
 
-.contact-content .form-control.is-invalid,
-.consent-field .check.is-invalid {
+.contact-content .form-control.inval,
+.consent-field .check.inval {
   border-color: #b42318;
 }
 
-.contact-content .form-control.is-invalid:focus {
+.contact-content .form-control.inval:focus {
   border-color: #b42318;
   box-shadow: 0 0 5px #b42318;
 }

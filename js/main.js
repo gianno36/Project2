@@ -225,6 +225,8 @@ function createProjectCard(project) {
 
             <h3>${project.title}</h3>
 
+            <p class="project-category">${project.category}</p>
+
             <p>${project.description}</p>
 
             <ul>
@@ -445,9 +447,9 @@ function displayProjectDetails(project) {
     `;
 
     /*Checks if the project contains additional sidebar information*/
-    if (project.sidebar && project.sidebar.length > 0) {
+    if (project.sidebar) {
 
-        const sidebar = project.sidebar[0];
+    const sidebar = project.sidebar;
 
         details.innerHTML += `
             <li><strong>Role:</strong> ${sidebar.role}</li>
@@ -489,21 +491,12 @@ function displayCaseStudy() {
 
     const project = getProject();
 
-    /*Updates the browser tab title and the main project heading*/
     document.title = `CCT360: ${project.title}`;
     projectTitle.textContent = project.title;
 
-    /*Displays the project description*/
-    document.querySelector("#project-description").textContent = project.description;
+    document.querySelector("#project-description").textContent =
+        project.description;
 
-    /*Checks if the project contains case study information*/
-    if (!project.pchallenges) {
-        document.querySelector(".main-content").textContent = "No information for this project";
-        document.querySelector(".detail-sidebar").hidden = true;
-        return;
-    }
-
-    /*Calls the functions responsible for displaying each section*/
     displayChallenges(project);
     displayMedia(project);
     displayResults(project);

@@ -5,42 +5,20 @@
 
 Option A: Extend Project 1.
 
-An interactive, responsive personal portfolio built using HTML, CSS,
-Bootstrap 6 and JavaScript, showcasing eight of my design and
-development projects that I have completed over my time at UTM.
-
-## Links
-
-- Live Website: [Will put soon]
-- Repository: [Will put soon]
-- Figma: [Will put soon]
-- Project 1: https://github.com/gianno36/Project1
-
 ## Features
 
 - Three pages with css and js links: Home, Case Study and Contact.
 - Dynamic project cards and case studies using data.js.
 - Live search and category filtering.
-- Dark mode toggle and saved projects using localStorage.
+- Dark mode toggle and saved projects.
 - Live character counter and project ratings.
 - Contact form validation and personalized confirmation.
 - Bootstrap navbar, drawer, cards, grid and accordion.
-- Custom CSS Flexbox, Grid and design variables.
-- Accessible labels, alt text, focus indicators and ARIA attributes.
-
-## Design
-
-Figma desktop (1440px), mobile (390px), interactive state and
-style guide exports are located in the design/ folder.
-
-The design maintains Project 1's original visual identity,
-Archivo typography and green highlight effects.
-
 
 ## Sources
 
 - Bootstrap 6 documentation
-- CCT360 lecture and tutorial materials
+- CCT360 lecture material
 - Google Fonts (Archivo)
 - My original portfolio content and images
 

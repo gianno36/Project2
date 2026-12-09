@@ -28,15 +28,15 @@ const projects = [
         ],
         visualmedia: [
             {
-                src: "images/sensible1.svg",
+                src: "images/sensible.svg",
                 alt: "Sensible start screen"
             },
             {
-                src: "images/sensible2.svg",
+                src: "images/sensible1.svg",
                 alt: "Sensible main screen"
             },
             {
-                src: "images/sensible3.svg",
+                src: "images/sensible2.svg",
                 alt: "Sensible calendar screen"
             }
         ],
